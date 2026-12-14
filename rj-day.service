@@ -1,0 +1,6 @@
+[Unit]
+Description=Create a daily practice note
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documents/ai-automation/Course
+ExecStart=/usr/bin/python3 daily.py day

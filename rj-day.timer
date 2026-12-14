@@ -1,0 +1,7 @@
+[Unit]
+Description=Daily practice at 07:30 local time
+[Timer]
+OnCalendar=*-*-* 07:30:00
+Persistent=true
+[Install]
+WantedBy=timers.target

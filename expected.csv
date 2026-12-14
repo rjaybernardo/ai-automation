@@ -1,0 +1,11 @@
+row,supplier,id,total,route,reason
+2,A,INV-17,1250,Clerk,matched
+3,A,INV-18,5000,Clerk,matched
+4,A,INV-19,5000.01,Manager,matched
+5,A,INV-20,100,Hold,check date
+6,A,INV-21,1250,Hold,line mismatch
+7,A,INV-22,1250,Hold,order mismatch
+8,A,INV-17,900,Hold,duplicate
+9,B,INV-17,900,Clerk,matched
+10,A,INV-23,100,Hold,check currency
+11,A,INV-24,0,Hold,check amount
